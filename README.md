@@ -1,1 +1,4 @@
 # projeto-equipe
+
+## Tecnologias
+- Git
