@@ -1,4 +1,4 @@
-# projeto-equipe
+# Projeto em Equipe — Git e GitHub
 
 ## Tecnologias
 Ferramentas utilizadas no fluxo colaborativo do curso:
