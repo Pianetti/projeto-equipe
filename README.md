@@ -1,4 +1,5 @@
-# projeto-equipe
+# Projeto em Equipe — Git e GitHub
+Repositório criado para praticar fluxo colaborativo no curso de Git e GitHub
 
 ## Tecnologias
 Ferramentas utilizadas no fluxo colaborativo do curso:
